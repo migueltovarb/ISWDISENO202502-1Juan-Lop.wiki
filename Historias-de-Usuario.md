@@ -7,7 +7,7 @@
 |------|------|
 |Nombre|Registro de Usuario|
 |Descripción|Como usuario nuevo, quiero registrarme en el sistema seleccionando mi rol (administrador o empleado), para poder acceder a la plataforma.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="786" height="928" alt="image" src="https://github.com/user-attachments/assets/199ae9ce-29a2-495d-8a12-19d4c93a6bf5" />|
 |Criterios de Aceptación|1. El campo de Correo Electrónico no puede estar vacío|
 ||2. El campo de Contraseña no puede estar vacío|
 ||3. El correo electrónico debe tener un formato válido|
@@ -23,7 +23,7 @@
 |------|------|
 |Nombre|Iniciar Sesión|
 |Descripción|Como usuario registrado, quiero iniciar sesión con mi correo y contraseña, para acceder al sistema según mi rol.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="782" height="835" alt="image" src="https://github.com/user-attachments/assets/9ed377fd-0ee2-40ae-90e1-19ea87add802" />|
 |Criterios de Aceptación|1. El campo de Correo Electrónico no puede estar vacío|
 ||2. El campo de Contraseña no puede estar vacío|
 ||3. El sistema debe validar que las credenciales sean correctas|
@@ -41,7 +41,7 @@
 |------|------|
 |Nombre|Crear Proyecto|
 |Descripción|Como administrador, quiero crear proyectos especificando nombre, descripción y fechas, para organizar las tareas.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="891" height="761" alt="image" src="https://github.com/user-attachments/assets/ce9bd580-2d85-40e5-bff4-40a44444c251" />|
 |Criterios de Aceptación|1. Solo usuarios con rol Administrador pueden crear proyectos|
 ||2. El campo Nombre del Proyecto no puede estar vacío|
 ||3. El campo Fecha de Inicio no puede estar vacío|
@@ -58,7 +58,7 @@
 |------|------|
 |Nombre|Ver Lista de Proyectos|
 |Descripción|Como administrador, quiero ver todos mis proyectos con su información básica, para gestionarlos.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="649" height="810" alt="image" src="https://github.com/user-attachments/assets/22facf43-ce3b-41a1-8afd-9bfed77dc5fc" />|
 |Criterios de Aceptación|1. Veo lista de todos los proyectos creados|
 ||2. Por cada proyecto veo: nombre, fechas, estado, número de tareas|
 ||3. Puedo buscar proyectos por nombre|
@@ -71,7 +71,7 @@
 |------|------|
 |Nombre|Dashboard de Proyecto|
 |Descripción|Como administrador, quiero ver el estado de un proyecto con sus tareas y métricas, para evaluar el progreso.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="645" height="622" alt="image" src="https://github.com/user-attachments/assets/e15b2363-3514-47ed-b001-032e5be3156e" />|
 |Criterios de Aceptación|1. Veo todas las tareas del proyecto agrupadas por estado|
 ||2. Veo lista de empleados con tareas asignadas en este proyecto|
 ||3. Veo métricas: % completado, tareas por estado|
@@ -88,7 +88,7 @@
 |------|------|
 |Nombre|Crear Tarea|
 |Descripción|Como administrador, quiero crear tareas dentro de un proyecto, para organizar el trabajo.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="587" height="585" alt="image" src="https://github.com/user-attachments/assets/18c9e0a3-d18d-4cbf-8197-d9c0f7ded373" />|
 |Criterios de Aceptación|1. Solo administradores pueden crear tareas|
 ||2. Debo seleccionar el proyecto al que pertenecerá|
 ||3. El campo Título no puede estar vacío|
@@ -104,7 +104,7 @@
 |------|------|
 |Nombre|Asignar Tarea|
 |Descripción|Como administrador, quiero asignar tareas a empleados, para distribuir el trabajo.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="517" height="653" alt="image" src="https://github.com/user-attachments/assets/3b67ffca-59f9-4652-95ec-8472b92e87d9" />|
 |Criterios de Aceptación|1. Solo administradores pueden asignar tareas|
 ||2. Veo la lista completa de empleados del sistema|
 ||3. Puedo asignar a cualquier empleado|
@@ -120,7 +120,7 @@
 |------|------|
 |Nombre|Reasignar Tarea|
 |Descripción|Como administrador, quiero reasignar tareas a otros empleados, para redistribuir la carga de trabajo.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="520" height="717" alt="image" src="https://github.com/user-attachments/assets/21631e62-62cf-4778-8d6e-fc24e8d11470" />|
 |Criterios de Aceptación|1. Solo administradores pueden reasignar|
 ||2. Veo el empleado actualmente asignado|
 ||3. Veo lista de empleados disponibles|
@@ -136,7 +136,7 @@
 |------|------|
 |Nombre|Modificar Fecha de Entrega|
 |Descripción|Como administrador, quiero modificar la fecha de entrega de una tarea, para ajustar plazos.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="513" height="634" alt="image" src="https://github.com/user-attachments/assets/f9d59350-c1a4-478d-be54-717b9d74c571" />|
 |Criterios de Aceptación|1. Solo administradores pueden modificar fechas|
 ||2. La nueva fecha no puede estar vacía|
 ||3. La nueva fecha no puede ser anterior a hoy|
@@ -153,7 +153,7 @@
 |------|------|
 |Nombre|Dashboard de Empleado|
 |Descripción|Como empleado, quiero ver mis tareas organizadas por proyecto, para tener claridad sobre mi trabajo.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="644" height="867" alt="image" src="https://github.com/user-attachments/assets/07eb52bc-7abc-4221-b266-bcb05d8830b5" />|
 |Criterios de Aceptación|1. Veo mis tareas agrupadas por proyecto|
 ||2. Por cada proyecto veo su nombre y descripción|
 ||3. Veo solo tareas asignadas a mí|
@@ -169,7 +169,7 @@
 |------|------|
 |Nombre|Actualizar Estado|
 |Descripción|Como empleado, quiero actualizar el estado de mis tareas, para reflejar mi avance.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="513" height="671" alt="image" src="https://github.com/user-attachments/assets/31e43f43-c1fd-4c5d-84a5-3558cf5411e1" />|
 |Criterios de Aceptación|1. Solo puedo actualizar mis tareas|
 ||2. Estados: Pendiente, En Progreso, Completada, Bloqueada|
 ||3. Si marco "Bloqueada", debo agregar comentario obligatorio|
@@ -186,7 +186,7 @@
 |------|------|
 |Nombre|Notificaciones Admin|
 |Descripción|Como administrador, quiero recibir notificaciones sobre cambios en tareas, para monitorear el progreso.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="575" height="662" alt="image" src="https://github.com/user-attachments/assets/f7b9a052-5329-489b-8a0f-ca3681cf0e97" />|
 |Criterios de Aceptación|1. Recibo notificación cuando cambie el estado de una tarea|
 ||2. Recibo notificación cuando una tarea sea bloqueada|
 ||3. Recibo notificación cuando se complete una tarea|
@@ -202,7 +202,7 @@
 |------|------|
 |Nombre|Notificaciones Empleado|
 |Descripción|Como empleado, quiero recibir notificaciones sobre mis tareas, para estar informado.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="580" height="622" alt="image" src="https://github.com/user-attachments/assets/0bed2009-f3b7-41b9-a414-6cfd77a81ff3" />|
 |Criterios de Aceptación|1. Recibo notificación cuando me asignen una tarea|
 ||2. Recibo notificación cuando me reasignen una tarea|
 ||3. Recibo notificación 24 horas antes del vencimiento|
@@ -220,7 +220,7 @@
 |------|------|
 |Nombre|Generar Reportes|
 |Descripción|Como administrador, quiero generar reportes de productividad, para evaluar el desempeño.|
-|Wireframe|*[Pendiente]*|
+|Wireframe|<img width="578" height="889" alt="image" src="https://github.com/user-attachments/assets/8e6ad718-bc50-45c7-b4ec-d69674923de7" />|
 |Criterios de Aceptación|1. Solo administradores pueden generar reportes|
 ||2. Puedo elegir: Por Proyecto, Por Empleado, o General|
 ||3. Puedo seleccionar período: Semanal, Mensual, Personalizado|
