@@ -1,4 +1,4 @@
-## 🔒 Requerimientos No Funcionales (RN)
+##  Requerimientos No Funcionales (RN)
 
 ### RN01 - Tiempo de Respuesta
 El sistema debe responder a las solicitudes del usuario en menos de 3 segundos para operaciones normales (crear proyecto, crear tarea, asignar tarea, actualizar estado) y menos de 8 segundos para la generación de reportes y dashboards de proyecto.
